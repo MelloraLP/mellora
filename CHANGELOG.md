@@ -2,6 +2,14 @@
 
 What shipped on [app.mellora.org](https://app.mellora.org), newest first. Dates are UTC.
 
+## 2026-12-17 — Metric pools
+
+- Metric's pools on Robinhood Chain: deposit, add, withdraw, and see the position against simply holding the tokens.
+- PnL & activity lists Metric deposits and withdrawals. The PnL totals cover Uniswap grids only.
+- Swap: a small price move no longer stops a swap. It goes through at the minimum shown, never below it, also between
+  networks.
+- Swap: the wallet list shows more of the tokens you hold, with logos.
+
 ## 2026-11-25 — Swap with a bridge
 
 - Move funds between networks right inside Swap: from Ethereum, Base, Arbitrum, Optimism, BNB Chain, Polygon,

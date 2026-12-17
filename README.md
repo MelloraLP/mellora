@@ -5,7 +5,8 @@
 <a href="https://mellora.org">mellora.org</a> · <a href="https://app.mellora.org">app.mellora.org</a> · <a href="https://x.com/MelloraLP">@MelloraLP</a></p>
 
 Mellora is a non-custodial liquidity terminal for Uniswap. It reads the chain itself: live pools and trades,
-liquidity depth on the chart, and position tools built around your own wallet.
+liquidity depth on the chart, and position tools built around your own wallet. Metric's pools on Robinhood Chain are in
+the same app.
 
 This repository is Mellora's public home: what it does, where it runs, and what shipped when (see
 [CHANGELOG.md](CHANGELOG.md) and the Releases). The application's source is not published here.
@@ -15,7 +16,7 @@ This repository is Mellora's public home: what it does, where it runs, and what 
 | Network | Status | What works |
 |---|---|---|
 | Elysium (chain 99901) | Live | Pools, charts, trades and depth; create, collect, move and close Uniswap v4 positions; grids; swaps; bridge |
-| Robinhood Chain (chain 4663) | Live · Beta | Pools, Robinhood Stock Tokens, Uniswap v3 and v4 positions, swaps; bridge |
+| Robinhood Chain (chain 4663) | Live | Pools, Robinhood Stock Tokens, Uniswap v3 and v4 positions, Metric pools, swaps; bridge |
 
 Switch networks in the app's header, or in your wallet.
 
@@ -27,7 +28,9 @@ Switch networks in the app's header, or in your wallet.
 - **Charts and trades.** Candles built from every swap, and a live trade feed per pool and for the whole chain.
 - **Positions and grids.** Create, collect, move and close Uniswap positions, or place a ladder of ranges in one
   transaction.
-- **Swaps.** The better quote of Uniswap and KyberSwap.
+- **Metric pools** (Robinhood Chain). Deposit into Metric's pools, choose your bins, and see what the position holds now
+  against simply holding the tokens.
+- **Swaps.** The best quote of Uniswap, KyberSwap and, on Elysium, 0x.
 - **Bridge.** Move funds between networks inside Swap, e.g. from Base or Arbitrum into Robinhood Chain or Elysium.
   Routes from Relay, LI.FI and Across, with fees, gas and time shown before you sign, followed until they land.
 - **Robinhood Stock Tokens** (Robinhood Chain). Stock Tokens in a view of their own, with tickers and company logos.
@@ -41,8 +44,8 @@ Switch networks in the app's header, or in your wallet.
 - **Non-custodial.** No keys, no deposits, no accounts. Every transaction is built for your wallet and signed by you.
 - **Exact approvals.** Approvals for the amount each action needs, never an unlimited allowance left behind.
 - **Simulated first.** Each position and swap transaction is simulated against the chain before you sign it.
-- **Known contracts only.** Positions go to Uniswap's own contracts. A KyberSwap route is checked against its known
-  router before you sign. A bridge route goes only to its provider's known contracts, and its quote is checked
+- **Known contracts only.** Positions go to the contracts of Uniswap or Metric themselves. A KyberSwap or 0x route is
+  checked against its provider's known contracts before you sign. A bridge route goes only to its provider's known contracts, and its quote is checked
   again right before you sign.
 
 ## Official channels
@@ -54,5 +57,5 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md).
 ## Disclaimer
 
 Mellora is an independent interface. It is not affiliated with, endorsed by or operated by Kinetiq, the Elysium
-network, Robinhood Markets, Robinhood Chain, Offchain Labs, Paxos, KyberSwap, Relay, LI.FI, Across, Uniswap
+network, Robinhood Markets, Robinhood Chain, Offchain Labs, Paxos, Metric, KyberSwap, 0x, Relay, LI.FI, Across, Uniswap
 Labs or the Uniswap Foundation. Providing liquidity can lose money. Market data can be wrong or late.
